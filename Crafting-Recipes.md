@@ -102,18 +102,11 @@ Shapeless Crafting
  <tr>
   <th><img src="https://minecraft.wiki/images/Bone_JE3_BE2.png?b405e" width="40px" height="40px"/></th>
   <th><img src="https://minecraft.wiki/images/Coal_JE4_BE3.png?165e9" width="40px" height="40px"/></th>
-  <th><img src="" width="40px" height="40px"/></th>
  </tr>
  <tr>
   <th><img src="https://github.com/user-attachments/assets/6cf63db6-11e2-4452-a635-d6664c33f37c" width="40px" height="40px"/></th>
   <th><img src="https://minecraft.wiki/images/Charcoal_JE4_BE4.png?9a1ec" width="40px" height="40px"/></th>
-  <th><img src="" width="40px" height="40px"/></th>
   <th><img src="https://minecraft.wiki/images/Grid_layout_Arrow_%28small%29.png?a4894" height="40px"/></th>
   <th><img src="https://github.com/user-attachments/assets/5b117df4-c193-4411-a4a5-4cfd4a3e3681" width="40px" height="40px"/></th>
- </tr>
- <tr>
-  <th><img src="" width="40px" height="40px"/></th>
-  <th><img src="" width="40px" height="40px"/></th>
-  <th><img src="" width="40px" height="40px"/></th>
  </tr>
 </table>
