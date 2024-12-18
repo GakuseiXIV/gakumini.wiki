@@ -1,5 +1,5 @@
 # Coins
-![coins](https://github.com/user-attachments/assets/e2fae3c4-048d-48ca-a941-1f843bfcfd6e) **Coins** are items that can be modified with a **branding block**.
+![coins](https://github.com/user-attachments/assets/e2fae3c4-048d-48ca-a941-1f843bfcfd6e) **Coins** are items that can be modified with a [branding block](https://github.com/GakuseiXIV/gakumini/wiki/Branding-Block).
 
 ## Obtaining
 Copper, gold, iron and (rarely) emerald coins can be found in the following loot tables.
